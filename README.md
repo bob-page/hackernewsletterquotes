@@ -6,7 +6,7 @@ Thanks to Kale Davis for creating and maintaining Hacker Newsletter.
 
 This is an unofficial fan project and isn't affiliated with the newsletter. Corrections and missing issues are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**687 unique quotes from 753 issues**, newest first. 58 issue numbers are still missing.
+**688 unique quotes from 754 issues**, newest first. 58 issue numbers are still missing.
 
 - Attributions are as printed in the newsletter and haven't been verified.
 - Dates are the date printed in each issue.
@@ -18,6 +18,7 @@ This is an unofficial fan project and isn't affiliated with the newsletter. Corr
 
 | Issue | Date | Quote | Attribution | Notes |
 | --- | --- | --- | --- | --- |
+| #820 | 2026-12-04 | When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless. | Warren Buffett |  |
 | #819 | 2026-11-19 | You cannot make a spoon that is better than a spoon. | Umberto Eco |  |
 | #818 | 2026-11-13 | How hard can it be? | Jensen Huang |  |
 | #817 | 2026-11-06 | The true soldier fights not because he hates what is in front of him, but because he loves what is behind him. | G.K. Chesterton |  |
