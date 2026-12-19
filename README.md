@@ -6,7 +6,7 @@ Thanks to Kale Davis for creating and maintaining Hacker Newsletter.
 
 This is an unofficial fan project and isn't affiliated with the newsletter. Corrections and missing issues are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**689 unique quotes from 755 issues**, newest first. 58 issue numbers are still missing.
+**690 unique quotes from 756 issues**, newest first. 58 issue numbers are still missing.
 
 - Attributions are as printed in the newsletter and haven't been verified.
 - Dates are the date printed in each issue.
@@ -18,6 +18,7 @@ This is an unofficial fan project and isn't affiliated with the newsletter. Corr
 
 | Issue | Date | Quote | Attribution | Notes |
 | --- | --- | --- | --- | --- |
+| #822 | 2026-12-18 | Aim at Heaven and you will get earth thrown in, aim at earth and you will get neither. | C.S. Lewis |  |
 | #821 | 2026-12-11 | Be like a duck. Calm on the surface, but always paddling like the dickens underneath. | Michael Caine |  |
 | #820 | 2026-12-04 | When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless. | Warren Buffett |  |
 | #819 | 2026-11-19 | You cannot make a spoon that is better than a spoon. | Umberto Eco |  |
